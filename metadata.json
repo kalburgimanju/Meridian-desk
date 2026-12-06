@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Desk",
+  "description": "Strategic stock market analyzer featuring Top 10 guru investment strategies, 10-month performance tracking, entry/exit charting, fundamentals (P/E, RoCE, RR), financial statements, predictions, and peer comparisons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
